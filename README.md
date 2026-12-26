@@ -2,18 +2,11 @@
 
 ### 25 günlük interaktif güzellik sürprizi
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Responsive-Design-8aa9d6?style=for-the-badge" alt="Responsive design">
-</p>
-
 **Kış atmosferinde tasarlanmış, 25 çekmeceli dijital bir güzellik takvimi.**
 Şatonun kapılarını aç, günlerin çekmecelerini keşfet ve ürünlerini kendi koleksiyon rafında biriktir.
 
 </div>
-
+![Kış Şatosu](kis-satosu.png)
 ---
 
 ## ✨ Proje Hakkında
