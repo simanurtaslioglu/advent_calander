@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lancôme Kış Şatosu </title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="kar" aria-hidden="true"></canvas>
+
+<header>
+  <div class="marka">LANCÔME</div>
+  <h1>Kış Şatosu</h1>
+  <p>25 günlük güzellik sürprizi</p>
+  <p class="not">Konsept çalışması · Lancôme'un resmi sayfası değildir, çizimler temsilidir</p>
+</header>
+
+<main class="sato">
+  <svg class="cati" viewBox="0 0 640 170" aria-hidden="true">
+    <g fill="#c9d3ea"><rect y="105" width="52" height="65"/><rect x="588" y="105" width="52" height="65"/>
+      <path d="M52 170V135h30v15h30v-15h30v15h30v-15h30v15h30v-15h30v15h116v-15h30v15h30v-15h30v15h30v-15h30v15h30v-15h30v35z"/></g>
+    <g fill="#1e3a6e"><path d="M-2 108L26 22l28 86zM586 108l28-86 28 86zM205 150L320 32l115 118z"/></g>
+    <g fill="#f4f8ff"><path d="M26 22l12 38-8-5-7 8-9-6zM614 22l12 35-9 6-7-8-8 5zM320 32l45 46-19-6-12 11-14-12-16 11-11-9-18 5z"/></g>
+    <g stroke="#cfe0f5" stroke-width="2" fill="#cfe0f5"><path d="M26 22V4M614 22V4M320 32V8"/><path d="M26 5l18 5-18 6zM614 5l18 5-18 6zM320 9l22 6-22 7z"/></g>
+    <circle cx="320" cy="112" r="20" fill="#e3f1ff" stroke="#cfe0f5" stroke-width="5"/>
+    <path d="M320 92v40M300 112h40" stroke="#1e3a6e" stroke-width="3"/>
+  </svg>
+  <div class="govde">
+    <div class="kule"><i></i><i></i><i></i></div>
+    <div class="sahne" id="sahne">
+      <div class="izgara" id="izgara"></div>
+      <button class="kanat sol" id="kanatSol" aria-label="Şato kapısını aç"></button>
+      <button class="kanat sag" id="kanatSag" aria-label="Şato kapısını aç"></button>
+      <button class="kapi-yazi" id="kapiYazi">Kapıları aç</button>
+    </div>
+    <div class="kule"><i></i><i></i><i></i></div>
+  </div>
+  <div class="zemin"></div>
+</main>
+
+
+<div class="alt">
+  <button id="geriKapat">Sırayla geri kapat</button>
+  <button id="kapiKapat">Şatoyu kapat</button>
+  <button id="sesDugme" aria-pressed="true">🔊 Ses açık</button>
+</div>
+<h2>Koleksiyonum <span id="sayac">0/25</span></h2>
+<div class="raf" id="raf"></div>
+
+<div class="perde" id="perde" hidden>
+  <div class="kart" role="dialog" aria-modal="true" aria-labelledby="ad">
+    <small id="gun"></small>
+    <div id="resim"></div>
+    <h3 id="ad"></h3>
+    <p id="aciklama"></p>
+    <button id="tamam">Rafa koy</button>
+  </div>
+</div>
+
+<canvas id="isilti" aria-hidden="true"></canvas>
+<script src="script.js"></script>
+
+</body>
+</html>
