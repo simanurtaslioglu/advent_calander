@@ -1,7 +1,3 @@
-<div align="center">
-
-<img src="assets/lancome-kis-satosu-banner.svg" alt="Lancôme Kış Şatosu — 25 günlük güzellik sürprizi" width="100%">
-
 # ❄️ Lancôme Kış Şatosu
 
 ### 25 günlük interaktif güzellik sürprizi
