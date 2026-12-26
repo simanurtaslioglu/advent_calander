@@ -3,6 +3,7 @@
 ### 25 günlük interaktif güzellik sürprizi
 
 **Kış atmosferinde tasarlanmış, 25 çekmeceli dijital bir güzellik takvimi.**
+
 Şatonun kapılarını aç, günlerin çekmecelerini keşfet ve ürünlerini kendi koleksiyon rafında biriktir.
 
 ![Kış Şatosu](kis-satosu.png)
