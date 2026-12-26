@@ -139,4 +139,4 @@ Bu proje portföy ve öğrenme amacıyla hazırlanmış bir ön yüz geliştirme
 **Made with ❄️, HTML, CSS & JavaScript**
 
 </div>
-***S|Code
+**S|Code**
